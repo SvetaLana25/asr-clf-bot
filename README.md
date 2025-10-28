@@ -3,4 +3,4 @@
 Перед запуском сервера и бота нужно обучить классификатор:
 
 ```bash
-python train_classifier.py --data sample_dataset.csv --out artifacts
+python train_classifier.py --data enron_spam_data.csv --out artifacts
